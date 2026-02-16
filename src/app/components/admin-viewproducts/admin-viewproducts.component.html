@@ -1,0 +1,14 @@
+<div class="row pt-5">
+    <div class="col-md-4" *ngFor="let p of products">
+            <div class="card">
+            <div class="card-header">
+                <img [src]="p.productImage" alt="" height="200" width="200">
+            </div>
+            <div class="card-body">
+                <h1 class="card-title">{{p.productName}}</h1>
+                <p>Price : {{p.productPrice}}</p>
+            </div>
+        </div>
+        
+    </div>
+</div>
